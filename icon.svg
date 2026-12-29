@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6b57"/><stop offset="1" stop-color="#d81f45"/></linearGradient>
+    <linearGradient id="tray" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a3f63"/><stop offset="1" stop-color="#2d2542"/></linearGradient>
+  </defs>
+  <!-- tray the video drops into -->
+  <path d="M10 72h108v28a18 18 0 0 1-18 18H28a18 18 0 0 1-18-18z" fill="#1c1630"/>
+  <!-- the video, a play button turned to point down like a download arrow -->
+  <rect x="22" y="8" width="84" height="88" rx="16" fill="url(#face)"/>
+  <path d="M42 33.500h44a5 5 0 0 1 4.200 7.700L68.200 73.500a5 5 0 0 1-8.400 0L37.800 41.200a5 5 0 0 1 4.200-7.700z" fill="#fff"/>
+  <!-- front of the tray -->
+  <path d="M10 72h18a7 7 0 0 1 6.600 4.700l2.600 7.600a7 7 0 0 0 6.600 4.700h40.400a7 7 0 0 0 6.600-4.700l2.600-7.600A7 7 0 0 1 100 72h18v26a18 18 0 0 1-18 18H28a18 18 0 0 1-18-18z" fill="url(#tray)"/>
+</svg>
